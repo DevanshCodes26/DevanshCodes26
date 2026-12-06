@@ -43,6 +43,14 @@ I am a passionate developer focused on building practical software applications 
 - Employee management web application.
 - Built using HTML and CSS.
 
+### 4. Electricity Billing System
+
+Java-based Electricity Billing application.
+
+Designed to manage electricity billing operations.
+
+Focused on customer and electricity billing management.
+
 ---
 
 ## 🎯 Career Interests
