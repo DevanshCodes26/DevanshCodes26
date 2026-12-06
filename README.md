@@ -57,8 +57,6 @@ I am a passionate developer focused on building practical software applications 
 
 ---
 
----
-
 ⭐ Thanks for visiting my profile!
 
 
