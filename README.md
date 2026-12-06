@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Devansh Verma
+# 👋 Hi, I'm Devyansh Verma
 
 ### 💻 Java Full Stack Developer | Software Developer
 
