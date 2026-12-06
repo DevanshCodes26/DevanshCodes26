@@ -57,6 +57,12 @@ I am a passionate developer focused on building practical software applications 
 
 ---
 
+---
+
+⭐ Thanks for visiting my profile!
+
+
+---
 
 ## 🛠️ Languages and Technologies
 
@@ -74,5 +80,5 @@ I am a passionate developer focused on building practical software applications 
 ![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellij-idea&logoColor=white)
 
 
-⭐ Thanks for visiting my profile!
+
 
