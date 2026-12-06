@@ -57,10 +57,6 @@ I am a passionate developer focused on building practical software applications 
 
 ---
 
-⭐ Thanks for visiting my profile!
-
-
----
 
 ## 🛠️ Languages and Technologies
 
@@ -76,4 +72,7 @@ I am a passionate developer focused on building practical software applications 
 ![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=android-studio&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
 ![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellij-idea&logoColor=white)
+
+
+⭐ Thanks for visiting my profile!
 
